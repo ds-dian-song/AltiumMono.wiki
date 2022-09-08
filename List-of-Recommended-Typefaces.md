@@ -11,7 +11,8 @@ My Criteria is as follows:
 - Monospaced
 ### TT Lakes Neue
 > TT Lakes Neue is a simple and functional sans-serif that draws inspiration from Finnish signs of the functionalism era.
-Foundry: TypeType
+
+Foundry: [TypeType](https://typetype.org/fonts/tt-lakes-neue/)
 Designers: 
 Where to get it:
-(Monotype)[https://enterprise.monotype.com/en/family/typetype/tt-lakes-neue] either through subscription or license purchase
+[Monotype](https://enterprise.monotype.com/en/family/typetype/tt-lakes-neue) either through subscription or license purchase
