@@ -16,3 +16,20 @@ Where to get it: [Monotype](https://enterprise.monotype.com/en/font/monotype/ind
 Numbers enclosed in circles.
 
 Where to get it: [Monotype](https://enterprise.monotype.com/en/family/monotype/numerics)
+
+### Motorcity by Device
+
+### Universal Mathematical Pi by Linotype
+
+### FF Care Pack by FontFont
+
+### Semaphore by Bitstream
+
+### FF Info Pict by FontFont
+
+
+
+
+
+
+
