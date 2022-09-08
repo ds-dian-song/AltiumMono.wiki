@@ -1,5 +1,6 @@
 ## Typefaces Similar to Altium Default Stroke
 Altium introduced its Default Stroke font as
+
 > A simple vector font designed for pen plotting and vector photo plotting
 
 Obviously This typeface has some desirable features -- No sharp corners, equal width. Overall speaking, it is a functional font that is reliable to use in PCB designs, either for the silkscreen layer or copper layer.
@@ -13,6 +14,9 @@ My Criteria is as follows:
 > TT Lakes Neue is a simple and functional sans-serif that draws inspiration from Finnish signs of the functionalism era.
 
 Foundry: [TypeType](https://typetype.org/fonts/tt-lakes-neue/)
+
 Designers: 
+
 Where to get it:
+
 [Monotype](https://enterprise.monotype.com/en/family/typetype/tt-lakes-neue) either through subscription or license purchase
