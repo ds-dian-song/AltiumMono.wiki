@@ -1,6 +1,7 @@
 ## Typefaces Similar to Altium Default Stroke
 Altium introduced its Default Stroke font as
 > A simple vector font designed for pen plotting and vector photo plotting
+
 Obviously This typeface has some desirable features -- No sharp corners, equal width. Overall speaking, it is a functional font that is reliable to use in PCB designs, either for the silkscreen layer or copper layer.
 In this section, I am listing a number of fonts, free or commercial, that functions similarly to the Default Stroke.
 My Criteria is as follows:
