@@ -10,6 +10,11 @@ My Criteria is as follows:
 - No sharp corners
 - Equal Width
 - Monospaced
+
+### Bitter
+> A “contemporary” slab serif typeface for text, it is specially designed for comfortably reading on any computer or device. The robust design started from the austerity of the pixel grid, based on rational rather than emotional principles. It combines the large x-heights and legibility of the humanistic tradition with subtle characteristics in the characters that inject a certain rhythm to flowing texts.
+
+
 ### TT Lakes Neue
 > TT Lakes Neue is a simple and functional sans-serif that draws inspiration from Finnish signs of the functionalism era.
 
