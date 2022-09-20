@@ -25,3 +25,5 @@ Designers:
 Where to get it:
 
 [Monotype](https://enterprise.monotype.com/en/family/typetype/tt-lakes-neue) either through subscription or license purchase
+
+### Space Mono
